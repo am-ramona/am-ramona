@@ -38,13 +38,18 @@
   <a href="https://github.com/am-ramona"><img src="https://readme-typing-svg.herokuapp.com?font=Pacifico&pause=1000&width=950&lines=I+build+high-performance+production+Web3%2C+trading+and+DAO+platforms;I+design+scalable%2C+performance-critical+frontend+architecture;I+turn+complex+on-chain+logic+into+intuitive%2C+accessible+user+experiences;I+ship+frontend-heavy+Web3+products+with+measurable+performance+and+UX+impact&center=true&height=80&color=e484fc&vCenter=true&size=25" alt="Typing SVG" /></a>
 </p> -->
 
-My name is **Ramona** and I am a software engineer, from **Lebanon** 🇱🇧 with a unique blend of **Computer Science**, **Rehabilitation Psychology**, and **Product Management** knowledge gained through Meta’s Full Stack Product Management Leadership program, where I placed 3rd among 500 learners in the Middle East.
+My name is **Ramona** 🇱🇧, a Senior Full-Stack Engineer and Technical Leader with 15+ years of experience across Web2 and Web3, specializing in **software architecture**, **full-stack engineering**, **frontend leadership**, and **blockchain-powered products**.
+
+My multidisciplinary foundation spans **Computer Science**, **Rehabilitation Psychology**, **Project Management**, and **Product Management**, combining engineering depth with technical leadership, product strategy, and cross-functional execution. I further strengthened this foundation through Meta's Full Stack Product Management Leadership program, ranking 1st in the Full Route and 3rd globally among 500 learners.
+
+I also bring a rare dimension to blockchain engineering: **real-world blockchain forensics** and **on-chain intelligence**. Recognized by Lebanese judicial authorities as the first Lebanese individual in the country's history to trace and help freeze her own stolen assets across traditional financial and blockchain systems, I achieved a first-of-its-kind milestone in Lebanon's blockchain investigations. This demonstrated advanced capabilities in cryptocurrency tracing, transaction analysis, blockchain forensics, and digital asset investigations, leading to my involvement as an expert forensic engineering consultant supporting the Lebanese Internal Security Forces (ISF).
 
 - 🔭 Fullstack Blockchain Engineer at **KPK** (formerly KarpatKey)  
 - 🏗 Previously at **Advanced Blockchain** & **Composable Foundation**
-- 📚 Currently learning **Solidity**
-- 🐞 Shipping production apps since **2012**
-- ⚡ In my free time, I play music, sing, hike in nature or design unique, self-expressive jewelry
+- 🐞 Building and shipping production apps since **2012**
+- 🔍 Blockchain Forensics | Cryptocurrency Tracing | On-Chain Intelligence
+- 🎯 Engineering focus: Web3 architecture, Ethereum/EVM, DeFi, scalable dApps, and high-performance frontend systems
+- 🎨 In my free time, I play music, sing, hike in nature or design unique, self-expressive jewelry
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me  
 
