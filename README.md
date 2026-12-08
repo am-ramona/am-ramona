@@ -64,8 +64,8 @@ const ramona = {
                                 WalletConnect, SIWE, Solidity, Hardhat, OpenZeppelin, Smart contract interaction],
     "Blockchain Forensics & On-Chain Intelligence": [
         Blockchain Forensics, Cryptocurrency Tracing, On-Chain Intelligence, Transaction Analysis, Blockchain Transaction Monitoring,
-        Digital Asset Tracing, Wallet Address Analysis, Transaction Graph Analysis, Fund Flow Analysis, Cross-Chain Tracing, Digital Asset Investigations,
-        Blockchain-Based Financial Crime Investigation
+        Digital Asset Tracing, Wallet Address Analysis, Transaction Graph Analysis, Fund Flow Analysis,
+        Cross-Chain Tracing, Digital Asset Investigations, Blockchain-Based Financial Crime Investigation
     ],
     "Frontend Architecture & Performance": [React, Next.js, TypeScript, SSR/SSG, TanStack / React Query, 
                                             CSS preprocessors (Sass, Less) / ShadCN / TailwindCSS / MaterialUI, 
