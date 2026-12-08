@@ -44,10 +44,10 @@ My multidisciplinary foundation spans **Computer Science**, **Rehabilitation Psy
 
 I also bring a rare dimension to blockchain engineering: **real-world blockchain forensics** and **on-chain intelligence**. Recognized by Lebanese judicial authorities as the first Lebanese individual in the country's history to trace and help freeze her own stolen assets across traditional financial and blockchain systems, I achieved a first-of-its-kind milestone in Lebanon's blockchain investigations. This demonstrated advanced capabilities in cryptocurrency tracing, transaction analysis, blockchain forensics, and digital asset investigations, leading to my involvement as an expert forensic engineering consultant supporting the Lebanese Internal Security Forces (ISF).
 
-- 🔭 Fullstack Blockchain Engineer at **KPK** (formerly KarpatKey)  
+- 🔍 **Expert Forensic Engineering Consultant** at **Lebanese Internal Security Forces (ISF)** — Blockchain Forensics | Cryptocurrency Tracing | On-Chain Intelligence
+- 🔭 **Fullstack Blockchain Engineer** at **KPK** (formerly KarpatKey)  
 - 🏗 Previously at **Advanced Blockchain** & **Composable Foundation**
 - 🐞 Building and shipping production apps since **2012**
-- 🔍 Blockchain Forensics | Cryptocurrency Tracing | On-Chain Intelligence
 - 🎯 Engineering focus: Web3 architecture, Ethereum/EVM, DeFi, scalable dApps, and high-performance frontend systems
 - 🎨 In my free time, I play music, sing, hike in nature or design unique, self-expressive jewelry
 
